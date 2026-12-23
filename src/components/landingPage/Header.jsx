@@ -6,7 +6,7 @@ function Header() {
         <>
             <header className='w-full bg-white border-b border-gray-100 sticky top-0 z-50' >
                 <div className='max-w-7xl mx-auto px-6 lg:px-10 py-4 flex items-center justify-between'>
-                    <h1 className='text-2xl font-bold text-[#a52cf6]'>Tractora</h1>
+                    <h1 className='text-2xl font-bold text-[#a52cf6]'>Trackora</h1>
 
                     <nav className='hidden md:flex item-center gap-8 text-sm font-medium text-gray-600'>
                         <a href="#features" className='hover:text-[#a52cf6]'>Features</a>
